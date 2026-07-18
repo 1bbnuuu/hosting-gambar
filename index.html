@@ -1,14 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<title>Galeri</title>
 </head>
-<body>
-  <img src="img/1.png" alt="web developer shapeyourlifeid">
-  <img src="img/2.png" alt="Website E-Voting">
-  <img src="img/3.png" alt="Website Buku Tamu">
-  <img src="img/4.png" alt="Sistem Arsip surat menggunakan Notion">
+<body class="bg-black min-h-screen">
+
+<div id="gallery" class="columns-2 sm:columns-3 md:columns-4 xl:columns-5 gap-3 p-3"></div>
+
+<div id="lightbox" class="hidden fixed inset-0 bg-black/90 items-center justify-center z-50 p-6">
+  <button id="closeBtn" class="absolute top-4 right-5 text-white text-3xl leading-none">&times;</button>
+  <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-4xl leading-none">&#8249;</button>
+  <img id="lightboxImg" src="" alt="" class="max-w-full max-h-full object-contain">
+  <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 text-white text-4xl leading-none">&#8250;</button>
+</div>
+
 </body>
+<script src="js/script.js"></script>
 </html>
